@@ -292,7 +292,7 @@ module.exports = function(controller) {
           return;
         }
         last_msg_id.push(message.client_msg_id);
-        var model_name = 'gemini-2.5-flash';
+        var model_name = 'gemini-3-flash-preview';
         if (message.text.indexOf('gemini2.0') >= 0){
           model_name = 'gemini-2.0-flash';
           message.text = message.text.replace('gemini2.0','');
