@@ -21,7 +21,7 @@ var last_msg_id = [];
 
 // Model version mapping table
 var modelVersionMap = {
-  'gemini-3-flash-preview': '3.0'
+  'gemini-3-flash-preview': '3.0',
   'gemini-3.5-flash': '3.5'
 };
 
