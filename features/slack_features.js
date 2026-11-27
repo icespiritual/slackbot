@@ -21,8 +21,7 @@ var last_msg_id = [];
 
 // Model version mapping table
 var modelVersionMap = {
-  'gemini-3-flash-preview': '3.0',
-  'gemini-3.5-flash': '3.5'
+  'gemini-3.8-flash': '3.8'
 };
 
 var player_list = new Object();
@@ -274,7 +273,7 @@ module.exports = function(controller) {
         messages.push({ role: "user", content: user_input });
         console.log("before xx\n");
         const completion = await openai.createChatCompletion({
-          model: "gpt-3.5-turbo",
+          model: "gpt-6-luna",
           messages: messages,
         });
       console.log("after xx\n");
@@ -291,7 +290,7 @@ module.exports = function(controller) {
           return;
         }
         last_msg_id.push(message.client_msg_id);
-        var model_name = 'gemini-3.5-flash';
+        var model_name = 'gemini-3.8-flash';
         console.log('model_name:', model_name);
         var response = null;
         try {
